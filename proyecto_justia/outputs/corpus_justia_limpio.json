@@ -1,0 +1,136 @@
+[
+    {
+        "id": 1,
+        "original": "El trabajador tenía derecho al pago de horas extras según el código sustantivo del trabajo.",
+        "limpio": "trabajador tenia derecho pago hora extra codigo sustantivo trabajo",
+        "tokens_lemas": [
+            "trabajador",
+            "tenia",
+            "derecho",
+            "pago",
+            "hora",
+            "extra",
+            "codigo",
+            "sustantivo",
+            "trabajo"
+        ]
+    },
+    {
+        "id": 2,
+        "original": "La sentencia C-123 de 2021 declaró inconstitucional la norma que limitaba la pensión de sobrevivientes.",
+        "limpio": "sentencia c 123 2021 declarar inconstitucional norma limitar pension sobrevivientes",
+        "tokens_lemas": [
+            "sentencia",
+            "c",
+            "123",
+            "2021",
+            "declarar",
+            "inconstitucional",
+            "norma",
+            "limitar",
+            "pension",
+            "sobrevivientes"
+        ]
+    },
+    {
+        "id": 3,
+        "original": "La empresa fue sancionada por no afiliar al trabajador al sistema de seguridad social.",
+        "limpio": "empresa sancionar afiliar trabajador sistema seguridad social",
+        "tokens_lemas": [
+            "empresa",
+            "sancionar",
+            "afiliar",
+            "trabajador",
+            "sistema",
+            "seguridad",
+            "social"
+        ]
+    },
+    {
+        "id": 4,
+        "original": "El despido injustificado genera el derecho a una indemnización equivalente a los salarios pendientes.",
+        "limpio": "despido injustificado generar derecho indemnizacion equivalente salario pendiente",
+        "tokens_lemas": [
+            "despido",
+            "injustificado",
+            "generar",
+            "derecho",
+            "indemnizacion",
+            "equivalente",
+            "salario",
+            "pendiente"
+        ]
+    },
+    {
+        "id": 5,
+        "original": "La fiscalía imputó cargos por hurto agravado al sindicado que fue capturado en flagrancia.",
+        "limpio": "fiscalia imputo cargo hurto agravado sindicado capturar flagrancia",
+        "tokens_lemas": [
+            "fiscalia",
+            "imputo",
+            "cargo",
+            "hurto",
+            "agravado",
+            "sindicado",
+            "capturar",
+            "flagrancia"
+        ]
+    },
+    {
+        "id": 6,
+        "original": "La cuota de alimentos debe ser pagada mensualmente para cubrir las necesidades del menor.",
+        "limpio": "cuota alimento pagar mensualmente cubrir necesidad menor",
+        "tokens_lemas": [
+            "cuota",
+            "alimento",
+            "pagar",
+            "mensualmente",
+            "cubrir",
+            "necesidad",
+            "menor"
+        ]
+    },
+    {
+        "id": 7,
+        "original": "La compraventa de bien inmueble requiere escritura pública para su oponibilidad frente a terceros.",
+        "limpio": "compraventa inmueble requerir escritura publicar oponibilidad frente tercero",
+        "tokens_lemas": [
+            "compraventa",
+            "inmueble",
+            "requerir",
+            "escritura",
+            "publicar",
+            "oponibilidad",
+            "frente",
+            "tercero"
+        ]
+    },
+    {
+        "id": 8,
+        "original": "La acción de tutela procede por la vulneración o amenaza de un derecho fundamental.",
+        "limpio": "accion tutela proceder vulneracion amenaza derecho fundamental",
+        "tokens_lemas": [
+            "accion",
+            "tutela",
+            "proceder",
+            "vulneracion",
+            "amenaza",
+            "derecho",
+            "fundamental"
+        ]
+    },
+    {
+        "id": 9,
+        "original": "La contratación estatal debe seguir principios de transparencia y selección objetiva.",
+        "limpio": "contratacion estatal seguir principio transparencia seleccion objetivo",
+        "tokens_lemas": [
+            "contratacion",
+            "estatal",
+            "seguir",
+            "principio",
+            "transparencia",
+            "seleccion",
+            "objetivo"
+        ]
+    }
+]

@@ -1,0 +1,8 @@
+{
+  "laboral": ["contrato", "salario", "hora extra", "indemnizacion", "despido", "seguridad social", "pension", "prestacion social", "cesantia"],
+  "penal": ["delito", "homicidio", "hurto", "prision", "imputado", "condena", "fiscalia", "captura", "extincion de dominio", "medida aseguramiento"],
+  "familia": ["custodia", "divorcio", "alimento", "union marital", "menor", "patria potestad", "adopcion", "violencia intrafamiliar"],
+  "civil": ["contrato", "propiedad", "responsabilidad civil", "arrendamiento", "obligacion", "compraventa", "nulidad", "posesion"],
+  "constitucional": ["tutela", "accion publica", "inconstitucional", "derecho fundamental", "revision constitucional"],
+  "administrativo": ["contratacion estatal", "nulidad", "servicio publico", "acto administrativo", "licitacion", "responsabilidad extracontractual"]
+}
